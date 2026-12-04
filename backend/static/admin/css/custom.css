@@ -1,0 +1,79 @@
+:root {
+  --admin-ink: #172b4d;
+  --admin-muted: #64748b;
+  --admin-line: #e2e8f0;
+  --admin-blue: #2457d6;
+  --admin-teal: #0f9b8e;
+  --admin-paper: #f4f7fb;
+}
+
+body, #container { background: var(--admin-paper); color: var(--admin-ink); }
+#header { position: relative !important; display: block !important; min-height: 88px; padding: 0 3.5%; background: #fff !important; color: var(--admin-ink); border-bottom: 1px solid var(--admin-line); box-shadow: 0 2px 12px rgb(15 23 42 / 4%); }
+#header #branding { position: absolute !important; top: 0; left: 3.5%; float: none !important; display: flex !important; align-items: center !important; justify-content: flex-start !important; height: 88px; min-height: 0; text-align: left !important; }
+#site-name { margin: 0; }
+.admin-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--admin-ink) !important; font-size: 17px; font-weight: 750; letter-spacing: -.025em; line-height: 1.1; }
+.admin-brand:hover { color: var(--admin-ink) !important; }
+.admin-brand strong { color: var(--admin-blue); }
+.admin-brand small { display: block; margin-top: 5px; color: var(--admin-muted); font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.admin-brand-mark { display: grid; width: 39px; height: 39px; place-items: center; border-radius: 12px; background: var(--admin-blue); color: #fff; font-size: 17px; box-shadow: 0 5px 12px rgb(36 87 214 / 20%); }
+#header #user-tools { position: absolute !important; top: 50%; right: 3.5%; float: none !important; max-width: 65%; margin: 0; padding: 0; transform: translateY(-50%); color: var(--admin-muted); font-size: 11px; font-weight: 600; letter-spacing: .04em; line-height: 1.8; text-align: right; }
+#user-tools strong, #user-tools a { color: var(--admin-ink) !important; }
+#user-tools a:hover { color: var(--admin-blue); }
+#user-tools button { border: 1px solid var(--admin-line) !important; border-radius: 9px !important; padding: 7px 10px !important; background: #fff !important; color: var(--admin-ink) !important; font-size: 11px; font-weight: 700; }
+#user-tools button:hover { background: #eef3ff !important; }
+.breadcrumbs { padding: 13px 3.5%; background: transparent; color: var(--admin-muted); font-size: 12px; }
+.breadcrumbs a { color: var(--admin-blue); }
+#content { max-width: 1500px; margin: 0 auto; padding: 10px 3.5% 40px; }
+#content h1 { margin: 4px 0 22px; color: var(--admin-ink); font-size: clamp(25px, 3vw, 32px); font-weight: 760; letter-spacing: -.035em; }
+#content-main { float: left; width: calc(72% - 16px); }
+#content-related { float: right; width: calc(28% - 16px); margin: 0; border: 1px solid var(--admin-line); border-radius: 17px; background: #fff; box-shadow: 0 5px 20px rgb(15 23 42 / 4%); }
+#content-related h2 { margin: 0; padding: 16px 19px; border-bottom: 1px solid #edf1f6; color: var(--admin-ink); font-size: 14px; }
+#content-related h3 { color: var(--admin-muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+#content-related .module { border: 0; box-shadow: none; }
+#content-related ul { padding: 0 18px 12px; }
+#content-related li { padding: 8px 0; border-bottom: 1px solid #f1f4f8; font-size: 12px; }
+#content-related li:last-child { border-bottom: 0; }
+.module, .inline-group { overflow: hidden; margin-bottom: 17px; border: 1px solid var(--admin-line); border-radius: 16px; background: #fff; box-shadow: 0 4px 18px rgb(15 23 42 / 3%); }
+.module caption, #content-main .module caption { padding: 14px 18px; background: #edf3ff !important; color: var(--admin-ink) !important; text-align: left; font-size: 12px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.module caption a, #content-main .module caption a, .module h2 a { color: var(--admin-ink) !important; }
+.module h2, .inline-group h2 { padding: 14px 18px; background: #edf3ff !important; color: var(--admin-ink) !important; font-size: 12px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.module table { width: 100%; }
+.module th, .module td { padding: 13px 17px; border-color: #edf1f6; }
+.module th { color: var(--admin-muted); font-size: 11px; letter-spacing: .04em; }
+.module td { font-size: 13px; }
+.module td a { color: var(--admin-blue); font-weight: 650; }
+.module td a:hover { color: #173da5; }
+.module tr:hover td { background: #f8faff; }
+a.addlink, a.changelink { padding-left: 19px; color: var(--admin-teal); font-size: 12px; font-weight: 700; }
+a.addlink:hover, a.changelink:hover { color: #08766c; }
+.object-tools a, .submit-row input, input[type="submit"], button[type="submit"] { border-radius: 10px !important; background: var(--admin-blue) !important; font-weight: 700 !important; }
+.object-tools a:hover, .submit-row input:hover, input[type="submit"]:hover { background: #1d48b4 !important; }
+input, textarea, select, .vTextField { border-color: #d5deea !important; border-radius: 9px !important; padding: 9px 11px !important; }
+input:focus, textarea:focus, select:focus { border-color: #7296ed !important; outline: 3px solid #e7eeff !important; }
+.selector, .filtered { border-color: var(--admin-line); border-radius: 12px; }
+.messagelist li { border-radius: 11px; box-shadow: none; }
+#footer { padding: 20px; color: var(--admin-muted); }
+
+/* Login screen */
+.login #container { width: min(440px, calc(100% - 32px)); margin: 8vh auto; overflow: hidden; border: 1px solid var(--admin-line); border-radius: 22px; background: #fff; box-shadow: 0 22px 65px rgb(23 43 77 / 12%); }
+.login #header { padding: 0 28px; box-shadow: none; }
+.login #content { padding: 28px; }
+.login #content h1 { margin-bottom: 8px; font-size: 25px; }
+.login .form-row { padding: 10px 0; }
+.login .submit-row { margin: 18px -28px -28px; padding: 18px 28px; border-top: 1px solid #edf1f6; background: #fafbfd; }
+
+@media (max-width: 900px) {
+  #content-main, #content-related { float: none; width: 100%; }
+  #content-related { margin-top: 18px; }
+}
+@media (max-width: 700px) {
+  #header { min-height: 122px; padding: 0 16px; }
+  #header #branding { top: 0; left: 16px; width: auto; height: 58px; }
+  #header #user-tools { top: 61px; right: 16px; left: 16px; max-width: none; transform: none; text-align: left; }
+  #header #user-tools button { margin-left: 4px; }
+  #content { padding-top: 22px; }
+  #content { padding: 12px 14px 30px; }
+  .breadcrumbs { padding: 12px 14px; }
+  .module th, .module td { padding: 10px 11px; }
+  .login #container { margin-top: 4vh; }
+}
